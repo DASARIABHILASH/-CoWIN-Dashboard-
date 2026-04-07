@@ -1,0 +1,100 @@
+/* Write your CSS here */
+.div1 {
+  width: 100vw;
+  background-color: #161625;
+  margin: 0px;
+  padding: 60px;
+  height: 100%;
+  padding-top: 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+}
+.h1 {
+  font-family: Roboto;
+  font-size: 23px;
+  color: #cbd5e1;
+  margin: 0px;
+  margin-top: 30px;
+  font-weight: 400;
+}
+.h2 {
+  font-family: Roboto;
+  font-size: 16px;
+  color: #94a3b8;
+  margin: 0px;
+  margin-top: 20px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+.div2 {
+  margin: 0px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  width: 130px;
+}
+.logo1 {
+  width: 300px;
+  height: 300px;
+}
+.div3 {
+  margin: 0px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: flex-start;
+  width: 90vw;
+  height: 100%;
+  margin-top: 10px;
+  padding: 20px;
+  margin-bottom: 40px;
+  background-color: #1c1c2b;
+}
+
+.div4 {
+  background-color: #1c1c2b;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  width: 90vw;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.div5 {
+  background-color: #1c1c2b;
+  margin-top: 20px;
+  margin-bottom: 40px;
+  width: 100%;
+  height: 700px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo1 {
+  width: 40px;
+  height: 40px;
+}
+.p1 {
+  font-family: Roboto;
+  font-size: 22px;
+  color: #2cc6c6;
+  margin: 0px;
+  font-weight: 600;
+}
+
+.loading {
+  background-color: #1c1c2b;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+}
